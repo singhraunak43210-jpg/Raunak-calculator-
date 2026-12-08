@@ -1,0 +1,41 @@
+package com.example.ui.theme
+
+import androidx.compose.ui.graphics.Color
+
+// Light Studio Palette
+val LightBackground = Color(0xFFF4F6FA)
+val LightSurface = Color(0xFFFFFFFF)
+val LightSurfaceVariant = Color(0xFFE9EEF5)
+val LightOutline = Color(0xFFDCE3EE)
+val LightTextPrimary = Color(0xFF0F172A)
+val LightTextSecondary = Color(0xFF475569)
+val LightPrimary = Color(0xFFE84D2B)
+val LightOnPrimary = Color(0xFFFFFFFF)
+val LightOperatorContainer = Color(0xFFE0E7FF)
+val LightOnOperatorContainer = Color(0xFF312E81)
+val LightUtilityContainer = Color(0xFFE4E9F2)
+val LightOnUtilityContainer = Color(0xFF1E293B)
+val LightScientificContainer = Color(0xFFEDF1F7)
+val LightOnScientificContainer = Color(0xFF334155)
+val LightError = Color(0xFFDC2626)
+val LightErrorContainer = Color(0xFFFEE2E2)
+val LightOnErrorContainer = Color(0xFF991B1B)
+
+// Dark Obsidian Palette
+val DarkBackground = Color(0xFF0B0F17)
+val DarkSurface = Color(0xFF121826)
+val DarkSurfaceVariant = Color(0xFF1A2233)
+val DarkOutline = Color(0xFF243047)
+val DarkTextPrimary = Color(0xFFF8FAFC)
+val DarkTextSecondary = Color(0xFF94A3B8)
+val DarkPrimary = Color(0xFFFF6341)
+val DarkOnPrimary = Color(0xFFFFFFFF)
+val DarkOperatorContainer = Color(0xFF232C4D)
+val DarkOnOperatorContainer = Color(0xFFA5B4FC)
+val DarkUtilityContainer = Color(0xFF212B3F)
+val DarkOnUtilityContainer = Color(0xFFE2E8F0)
+val DarkScientificContainer = Color(0xFF161E2E)
+val DarkOnScientificContainer = Color(0xFFCBD5E1)
+val DarkError = Color(0xFFF87171)
+val DarkErrorContainer = Color(0xFF451A1A)
+val DarkOnErrorContainer = Color(0xFFFCA5A5)

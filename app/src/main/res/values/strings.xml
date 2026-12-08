@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">Calculator</string>
+    <string name="cd_history">Calculation history</string>
+    <string name="cd_toggle_scientific">Toggle scientific keypad</string>
+    <string name="cd_toggle_theme">Switch color theme</string>
+    <string name="cd_backspace">Delete last character</string>
+    <string name="cd_clear">All clear</string>
+    <string name="cd_close_history">Close history</string>
+    <string name="cd_clear_history">Clear all history</string>
+    <string name="cd_copy_result">Copy result</string>
+    <string name="cd_angle_mode">Toggle degrees and radians</string>
+    <string name="title_history">History</string>
+    <string name="action_clear_all">Clear</string>
+    <string name="empty_history_title">No calculations yet</string>
+    <string name="empty_history_subtitle">Your recent equations and answers will appear here for quick reuse.</string>
+    <string name="copied_to_clipboard">Copied %1$s</string>
+    <string name="mode_deg">DEG</string>
+    <string name="mode_rad">RAD</string>
+    <string name="error_divide_by_zero">Can\'t divide by 0</string>
+    <string name="error_invalid_expression">Format error</string>
+    <string name="error_domain">Math error</string>
+    <string name="error_overflow">Value too large</string>
+</resources>
